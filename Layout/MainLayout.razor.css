@@ -1,0 +1,7 @@
+::deep .location-menu-select{
+    background-color: pink;
+}
+
+::deep .location-menu-select2{
+    background-color: blue;
+}

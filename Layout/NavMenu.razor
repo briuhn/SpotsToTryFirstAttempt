@@ -1,0 +1,69 @@
+﻿@* <MudPaper Width="250px" Class="py-3" Elevation="0">
+    <MudNavMenu>
+        <MudText Typo="Typo.h4" Class="headerNavMenu">My Application</MudText>
+        <MudText Typo="Typo.body2" Class="headerNavMenu mud-text-secondary"> Secondary text </MudText>
+        <MudDivider Class="mud-divider"/>
+        <MudText Typo="Typo.h6"> MY PLACES</MudText>
+        <MudNavLink Href="/dashboard"> Dashboard </MudNavLink>
+
+        <MudDivider Class="mud-divider"/>
+        <MudText></MudText>
+    </MudNavMenu>
+</MudPaper> *@
+
+@* <MudPaper Width="250px" Class="deex-nutz" Elevation="0">
+    <MudNavMenu>
+        <MudText Typo="Typo.h6" Class="px-4">My Places</MudText>
+        <MudText Typo="Typo.body2" Class="px-4 mud-text-secondary">loren ipsum</MudText>
+        <MudDivider Class="my-2"/>
+        <MudNavLink Href="/dashboard">Dashboard</MudNavLink>
+        <MudSpacer/>
+        <MudNavLink Href="/servers">Servers</MudNavLink>
+        <MudNavLink Href="/billing" Disabled="true">Billing</MudNavLink>
+        <MudNavGroup Title="Settings" Expanded="true">
+            <MudNavLink Href="/users">Users</MudNavLink>
+            <MudNavLink Href="/security">Security</MudNavLink>
+        </MudNavGroup>
+        <MudNavLink Href="/about">About</MudNavLink>
+    </MudNavMenu>
+</MudPaper> *@
+
+
+<MudPaper Width="250px" Class="py-3-place-sidebar" Elevation="0">
+    <MudNavMenu Dense="true">
+        <MudText Typo="Typo.h6" Class="px-4"> My Application </MudText>
+        <MudDivider Class="my-3" />
+
+        @* My Places Section *@
+        <MudText Typo="Typo.overline" Class="px-4 mb-2 mud-text-secondary"> My Places </MudText>
+
+        <MudNavLink Href="/places" Match="NavLinkMatch.All" Icon="@Icons.Material.Filled.Place"> All Places </MudNavLink>
+
+        <MudNavLink Href="/places/to-visit" Icon="@Icons.Material.Filled.Schedule"> To Visit </MudNavLink>
+
+        <MudNavLink Href="/places/visited" Icon="@Icons.Material.Filled.Check"> Visited </MudNavLink>
+
+        <MudNavLink Href="/pinned" Icon="@Icons.Material.Filled.PushPin"> Pinned </MudNavLink>
+
+        <MudDivider Class="mx-4 my-4" />
+
+        @* Categories Section *@
+        <MudText Typo="Typo.overline" Class="px-4 mb-2 mud-text-secondary"> Categories </MudText>
+
+        <MudNavLink Href="/places/restaurants" Icon="@Icons.Material.Filled.Restaurant"> Restaurants </MudNavLink>
+
+        <MudNavLink Href="/places/bars" Icon="@Icons.Material.Filled.LocalBar"> Bars </MudNavLink>
+
+        <MudNavLink Href="/places/arcades" Icon="@Icons.Material.Filled.SportsEsports"> Arcades </MudNavLink>
+
+        <MudNavLink Href="/places/coffee-shops" Icon="@Icons.Material.Filled.LocalCafe"> Coffee Shops </MudNavLink>
+
+        <MudNavLink Href="/places/activities" Icon="@Icons.Material.Filled.ConfirmationNumber"> Activities </MudNavLink>
+
+        <MudNavLink Href="/places/outdoors" Icon="@Icons.Material.Filled.Park"> Outdoors </MudNavLink>
+
+        @* Add Category *@
+        <MudNavLink Icon="@Icons.Material.Filled.Add" Class="mt-4"> Add Category </MudNavLink> @* i could add OnClick=@addcategory  where add cat is c# code *@
+
+    </MudNavMenu>
+</MudPaper>
